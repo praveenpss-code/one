@@ -60,10 +60,10 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
-</style>
+\n.promo-banner{padding:15px 14px 17px;background:linear-gradient(110deg,#781c16,#d64b30 52%,#f18b39);display:flex;flex-direction:column;align-items:center;gap:2px;letter-spacing:.06em;text-shadow:0 2px 9px #4c150b55}.promo-kicker{font-size:11px;font-weight:800;color:#ffe8a8}.promo-main{font:800 clamp(34px,5vw,54px)/1 Manrope,sans-serif;color:#fff;letter-spacing:-2px}.promo-main em{font-style:normal;color:#ffe18a}.promo-sub{font-size:12px;font-weight:800;color:#fff;letter-spacing:.1em}.promo-sub b{color:#ffe18a}@media(max-width:500px){.promo-banner{padding:12px 8px}.promo-kicker{font-size:9px}.promo-sub{font-size:9px}}\n</style>
 </head>
 <body>
-<div class="announcement">WELCOME OFFER — <b>50% OFF</b> ON YOUR FIRST ORDER</div>
+<div class="announcement promo-banner"><span class="promo-kicker">✨ EXCLUSIVE WELCOME OFFER ✨</span><strong class="promo-main">70% <em>OFF</em></strong><span class="promo-sub">YOUR FIRST ORDER <b>·</b> SHOP NOW &amp; SAVE BIG</span></div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
